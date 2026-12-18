@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Raw 10x matrices from GEO — download them yourself, see the README
+data/
+cache/
+
+# Analysis output: this repository ships code only.
+# Figures and result tables are available from the author on request.
+figures/
+results/
+*.h5ad
+
+# Manuscript drafts
+*.docx
+~$*
+.Rhistory
+.DS_Store
